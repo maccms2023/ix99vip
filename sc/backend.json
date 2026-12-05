@@ -1,7 +1,7 @@
 {
   "version": 1,
   "api": [
-     "https://yzf.xingyig.cn/user/sc/",
-    "https://yzf.xingyig.cn/user/sc/"
+     "https://yzf.xingyig.cn/user/sc/api/",
+    "https://yzf.xingyig.cn/user/sc/api/"
   ]
 }
