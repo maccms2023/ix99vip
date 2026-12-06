@@ -1,0 +1,15 @@
+{ "storeHouse": [ 
+    { "sourceName": "小苹果", "sourceUrl": "https://gh-proxy.org/https://raw.githubusercontent.com/redscarful/xpg/refs/heads/main/tbs.json" }, 
+    { "sourceName": "摸鱼线路", "sourceUrl": "https://6800.kstore.vip/fish.json" },  
+    { "sourceName": "潇洒线路", "sourceUrl": "https://la.kstore.space/download/2863/01.txt" }, 
+    { "sourceName":"王二小线","sourceUrl":"https://9280.kstore.vip/newwex.json"},
+    { "sourceName":"南风线路","sourceUrl":"https://gh-proxy.org/https://raw.githubusercontent.com/yoursmile66/TVBox/main/XC.json"},
+    { "sourceName":"欧歌线路","sourceUrl":"http://tv.nxog.top/m/111.php?ou=%E6%AC%A7%E6%AD%8C&mz=index2&xl=&jar=index2"},
+    { "sourceName":"道长线路","sourceUrl":"https://pastebin.com/raw/5NHaxyGR"},
+    { "sourceName":"100km","sourceUrl":"https://100km.top/0"},
+    { "sourceName":"香雅情线路","sourceUrl":"https://ghproxy.net/https://raw.githubusercontent.com/gaotianliuyun/gao/master/XYQ.json"},
+    { "sourceName":"肥猫线路","sourceUrl":"http://我不是.肥猫.live/接口禁止贩卖"},  
+    { "sourceName":"失效线路","sourceUrl":"http://38.102.87.21:3366/api.txt"},  
+    { "sourceName":"XH线路","sourceUrl":"https://xhdwc.tk/0"}
+    ] 
+}
