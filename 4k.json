@@ -6,7 +6,7 @@
  "sites": [
     {
       "key": "js豆瓣",
-      "name": "首页┆豆瓣推荐|app.xm555.tv",
+      "name": "首页┆APP下载访问xm555.tv",
       "type": 3,
       "api": "https://jihulab.com/ysxsbk/xduo/-/raw/main/libs/drpy2.min.js",
       "searchable": 0,
